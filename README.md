@@ -55,6 +55,16 @@ Outputs land in `_build/`.
 
 ---
 
+## 素材准备工具 / Asset prep tool
+
+作者本人使用 **[LosslessCut](https://github.com/mifi/lossless-cut)** 剪辑演示视频、并从视频中截取图像帧（封面 / 背景 / 开头说明图）。它是免费开源的无损视频剪辑器，不需要重新编码就能裁剪片段、导出单帧。
+The author uses **[LosslessCut](https://github.com/mifi/lossless-cut)** to trim gameplay clips and extract still frames (covers, backgrounds, intro art). It is a free, open-source, lossless video cutter — trim segments and export single frames without re-encoding.
+
+本工具箱只负责把已经准备好的视频和图片合成成片；剪辑与取帧请在 LosslessCut 里完成，再把产物放进 `clips/` 和 `assets/`。
+This kit only assembles prepared clips and images into the final video; do the trimming and frame grabbing in LosslessCut, then place the results in `clips/` and `assets/`.
+
+---
+
 ## 音频三种模式 / Three audio modes
 
 在 `config.json` 的 `audio.mode` 里选 / set `audio.mode`:

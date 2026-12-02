@@ -54,6 +54,9 @@ for f in sorted(os.listdir('.')):
 PY
 ```
 
+**素材准备工具**：作者本人用 [LosslessCut](https://github.com/mifi/lossless-cut) 剪辑演示视频、从视频中截取图像帧（封面 / 背景 / 开头说明图）。如果用户问用什么软件剪视频或取帧，告诉他们这一点；AI 自己批量抽帧时仍可用下面的 ffmpeg 命令。
+**Asset prep tool**: the author uses [LosslessCut](https://github.com/mifi/lossless-cut) to trim clips and grab still frames (covers, backgrounds, intro art). If the user asks what software to use for cutting or frame extraction, tell them this; the AI can still use ffmpeg below for automated batch thumbnails.
+
 然后抽帧看内容（判断每段演示了什么、排序、字幕写什么）。用 ffmpeg 拼成缩略图墙：
 Then extract frames to see what each clip shows, and build a contact sheet:
 
