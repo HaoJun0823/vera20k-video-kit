@@ -1,0 +1,25 @@
+# 运行时产物
+_build/
+
+# 实际配置（含用户自己的素材路径，不入库；示例用 config.example.json）
+config.json
+
+# 演示视频素材（体积大，不入库）
+clips/
+*.mp4
+*.mkv
+*.mov
+
+# 音乐（版权原因不入库）
+*.mp3
+*.wav
+*.ogg
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统
+Thumbs.db
+.DS_Store
+desktop.ini
